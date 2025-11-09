@@ -1,0 +1,164 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    📝 CAMBIOS REALIZADOS EN EL PROYECTO                    ║
+║                         Fecha: 08/11/2025 - 20:50                          ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+🔄 CAMBIO PRINCIPAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Se cambió el nombre de usuario "coronel" a "ronaldo" en todo el proyecto.
+
+
+📂 ARCHIVOS MODIFICADOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ ARCHIVOS DE CÓDIGO FUENTE:
+
+1. src/main/resources/import.sql
+   - Cambio: INSERT INTO users (username...) VALUES ('ronaldo'...)
+   - Línea 5: coronel → ronaldo
+
+2. src/main/java/com/tecsup/demo/PrjCrudSpringBootApplication.java
+   - Variable: hashCoronel → hashRonaldo
+   - Array passwords: "coronel" → "ronaldo"
+   - Mensaje: "Usuario: CORONEL" → "Usuario: RONALDO"
+
+3. src/main/java/com/tecsup/demo/utils/PasswordGenerator.java
+   - Variable: hashCoronel → hashRonaldo
+   - Array commonPasswords: "coronel" → "ronaldo"
+   - Mensaje: "Usuario: CORONEL" → "Usuario: RONALDO"
+
+
+✅ ARCHIVOS DE DOCUMENTACIÓN:
+
+4. README.md
+   - Usuario 1 - Coronel → Usuario 1 - Ronaldo
+   - Username: coronel → Username: ronaldo
+   - Lista de usuarios: coronel → ronaldo
+
+5. INSTRUCCIONES_RAPIDAS.md
+   - Opción 2 - Usuario Coronel → Opción 2 - Usuario Ronaldo
+   - Username: coronel → Username: ronaldo
+   - Verificación: Usuario CORONEL → Usuario RONALDO
+
+6. CREDENCIALES.txt
+   - USUARIO 1 - CORONEL → USUARIO 1 - RONALDO
+   - Username: coronel → Username: ronaldo
+   - Lista de usuarios: coronel → ronaldo
+
+7. LEEME_PRIMERO.txt
+   - Usuario Normal: coronel → ronaldo
+   - Lista de usuarios: coronel → ronaldo
+   - Verificación: Usuario CORONEL → Usuario RONALDO
+
+
+🔐 CREDENCIALES ACTUALIZADAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👤 USUARIO 1 - RONALDO (Usuario Normal)
+   Username: ronaldo
+   Password: 56789
+   Rol:      ROLE_USER
+
+👤 USUARIO 2 - ADMIN (Administrador)
+   Username: admin
+   Password: 56789
+   Roles:    ROLE_ADMIN, ROLE_USER
+
+
+✅ PRUEBAS REALIZADAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. ✅ Compilación exitosa
+   Comando: .\mvnw.cmd clean compile
+   Resultado: BUILD SUCCESS
+
+2. ✅ Ejecución de la aplicación
+   Comando: .\mvnw.cmd spring-boot:run
+   Resultado: Started PrjCrudSpringBootApplication in 5.262 seconds
+
+3. ✅ Verificación de credenciales en consola
+   Salida:
+   ==============================================
+   🔐 VERIFICANDO CREDENCIALES DE USUARIOS
+   ==============================================
+
+   Usuario: RONALDO
+   ✅ Password: 56789
+
+   Usuario: ADMIN
+   ✅ Password: 56789
+   ==============================================
+
+4. ✅ Base de datos actualizada
+   Verificado en: target/classes/import.sql
+   Usuario 'ronaldo' insertado correctamente
+
+5. ✅ Aplicación detenida
+   Todos los procesos Java terminados correctamente
+
+
+📋 RESUMEN DE CAMBIOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Total de archivos modificados: 7
+  - Código fuente: 3 archivos
+  - Documentación: 4 archivos
+
+Cambios realizados:
+  - Nombre de usuario en BD: coronel → ronaldo
+  - Variables en código: hashCoronel → hashRonaldo
+  - Mensajes de consola: CORONEL → RONALDO
+  - Documentación completa actualizada
+
+
+🚀 PRÓXIMOS PASOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para ejecutar el proyecto desde tu terminal:
+
+1. Abrir terminal en el directorio del proyecto
+
+2. Ejecutar:
+   .\mvnw.cmd spring-boot:run
+
+3. Acceder a: http://localhost:8086/
+
+4. Iniciar sesión con:
+   - Usuario: ronaldo
+   - Password: 56789
+   
+   O con:
+   - Usuario: admin
+   - Password: 56789
+
+
+📌 NOTAS IMPORTANTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• El proyecto ha sido probado y funciona correctamente
+• La aplicación está actualmente DETENIDA
+• Todos los cambios están compilados y listos para usar
+• La contraseña sigue siendo la misma (56789)
+• Solo cambió el nombre de usuario: coronel → ronaldo
+
+
+✅ ESTADO FINAL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Cambios aplicados correctamente
+✓ Código compilado sin errores
+✓ Aplicación probada y funcionando
+✓ Documentación actualizada
+✓ Proyecto detenido y listo para ejecutar
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║              ✨ CAMBIOS COMPLETADOS EXITOSAMENTE ✨                        ║
+║                                                                            ║
+║        El proyecto está listo para ejecutarse desde tu terminal           ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
